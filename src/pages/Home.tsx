@@ -7,8 +7,8 @@ import AnimatedSection from "@/components/AnimatedSection";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import transitImage from "@/assets/paytransit.png";
-import securityImage from "@/assets/wallet.png";
+import transitImage from "@/assets/transit-mobility.jpg";
+import digitalImage from "@/assets/digital-card.jpg";
 
 const Home = () => {
   return (
@@ -26,9 +26,13 @@ const Home = () => {
               complete payment terminal
             </h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto mb-10 leading-relaxed">
-              No additional hardware. No complicated setup. Just tap and accept payments instantly.
+              No additional hardware. No complicated setup. Just tap and accept
+              payments instantly.
             </p>
-            <motion.div whileHover={{ scale: 1.05 }} transition={{ duration: 0.4 }}>
+            <motion.div
+              whileHover={{ scale: 1.05 }}
+              transition={{ duration: 0.4 }}
+            >
               <Button asChild size="lg" className="text-base px-8 py-6 h-auto">
                 <Link to="/tap-to-pay">Explore Tap to Pay</Link>
               </Button>
@@ -52,7 +56,7 @@ const Home = () => {
                 </p>
               </motion.div>
             </AnimatedSection>
-            
+
             <AnimatedSection delay={0.2}>
               <motion.div
                 whileHover={{ y: -8, scale: 1.02 }}
@@ -68,7 +72,7 @@ const Home = () => {
                 </p>
               </motion.div>
             </AnimatedSection>
-            
+
             <AnimatedSection delay={0.3}>
               <motion.div
                 whileHover={{ y: -8, scale: 1.02 }}
@@ -101,7 +105,7 @@ const Home = () => {
           <ServiceCard
             title="Digital Wallet & Card Issuance"
             description="Launch your own digital payment ecosystem with our white-label wallet platform. Issue virtual and physical cards, manage card lifecycles, and seamlessly integrate with Apple Wallet and Google Pay for maximum reach."
-            image={securityImage}
+            image={digitalImage}
             link="/services#wallets"
             reverse
           />
@@ -125,7 +129,7 @@ const Home = () => {
           }}
           className="absolute inset-0 bg-gradient-radial from-white/10 to-transparent"
         />
-        
+
         <AnimatedSection className="max-w-5xl mx-auto px-6 lg:px-8 text-center relative z-10">
           <h2 className="text-4xl lg:text-display-lg font-semibold tracking-tight mb-10">
             Ready to transform your payment experience?
@@ -134,12 +138,23 @@ const Home = () => {
             Join thousands of businesses already using Yeri
           </p>
           <div className="flex flex-col sm:flex-row gap-6 justify-center">
-            <motion.div whileHover={{ scale: 1.05 }} transition={{ duration: 0.4 }}>
-              <Button asChild size="lg" variant="secondary" className="text-lg px-10 py-7 h-auto">
+            <motion.div
+              whileHover={{ scale: 1.05 }}
+              transition={{ duration: 0.4 }}
+            >
+              <Button
+                asChild
+                size="lg"
+                variant="secondary"
+                className="text-lg px-10 py-7 h-auto"
+              >
                 <Link to="/contact">Get Started</Link>
               </Button>
             </motion.div>
-            <motion.div whileHover={{ scale: 1.05 }} transition={{ duration: 0.4 }}>
+            <motion.div
+              whileHover={{ scale: 1.05 }}
+              transition={{ duration: 0.4 }}
+            >
               <Button
                 asChild
                 size="lg"

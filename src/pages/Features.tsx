@@ -2,7 +2,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import FeatureGrid from "@/components/FeatureGrid";
 import { Shield, Lock, Eye, AlertTriangle } from "lucide-react";
-import securityImage from "@/assets/feature-security.jpg";
+import securityFundamentalImage from "@/assets/security-fundamental.jpg";
 
 const Features = () => {
   return (
@@ -33,15 +33,20 @@ const Features = () => {
               Security is fundamental
             </h2>
             <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
-              We believe security and privacy are fundamental rights. Every transaction,
-              every interaction, every piece of data is protected by enterprise-grade security
-              that meets the highest global standards.
+              We believe security and privacy are fundamental rights. Every
+              transaction, every interaction, every piece of data is protected
+              by enterprise-grade security that meets the highest global
+              standards.
             </p>
           </div>
 
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center mb-16">
             <div className="rounded-2xl overflow-hidden shadow-xl animate-fade-in">
-              <img src={securityImage} alt="Security" className="w-full h-auto" />
+              <img
+                src={securityFundamentalImage}
+                alt="Security"
+                className="w-full h-auto"
+              />
             </div>
 
             <div className="space-y-8">
@@ -49,43 +54,64 @@ const Features = () => {
                 <div className="w-12 h-12 mb-4 rounded-full bg-primary/10 flex items-center justify-center">
                   <Lock className="w-6 h-6 text-primary" />
                 </div>
-                <h3 className="text-2xl font-semibold mb-3">End-to-End Encryption</h3>
+                <h3 className="text-2xl font-semibold mb-3">
+                  End-to-End Encryption
+                </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  All payment data is encrypted in transit and at rest using industry-standard
-                  AES-256 encryption. Your data is never accessible in plain text.
+                  All payment data is encrypted in transit and at rest using
+                  industry-standard AES-256 encryption. Your data is never
+                  accessible in plain text.
                 </p>
               </div>
 
-              <div className="animate-slide-up" style={{ animationDelay: "100ms" }}>
+              <div
+                className="animate-slide-up"
+                style={{ animationDelay: "100ms" }}
+              >
                 <div className="w-12 h-12 mb-4 rounded-full bg-primary/10 flex items-center justify-center">
                   <Shield className="w-6 h-6 text-primary" />
                 </div>
-                <h3 className="text-2xl font-semibold mb-3">PCI DSS Level 1 Compliant</h3>
+                <h3 className="text-2xl font-semibold mb-3">
+                  PCI DSS Level 1 Compliant
+                </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  We maintain the highest level of payment card industry compliance, regularly
-                  audited by third-party security assessors.
+                  We maintain the highest level of payment card industry
+                  compliance, regularly audited by third-party security
+                  assessors.
                 </p>
               </div>
 
-              <div className="animate-slide-up" style={{ animationDelay: "200ms" }}>
+              <div
+                className="animate-slide-up"
+                style={{ animationDelay: "200ms" }}
+              >
                 <div className="w-12 h-12 mb-4 rounded-full bg-primary/10 flex items-center justify-center">
                   <Eye className="w-6 h-6 text-primary" />
                 </div>
-                <h3 className="text-2xl font-semibold mb-3">Advanced Tokenization</h3>
+                <h3 className="text-2xl font-semibold mb-3">
+                  Advanced Tokenization
+                </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Sensitive payment credentials are replaced with secure tokens, ensuring card
-                  numbers are never stored or transmitted in their original form.
+                  Sensitive payment credentials are replaced with secure tokens,
+                  ensuring card numbers are never stored or transmitted in their
+                  original form.
                 </p>
               </div>
 
-              <div className="animate-slide-up" style={{ animationDelay: "300ms" }}>
+              <div
+                className="animate-slide-up"
+                style={{ animationDelay: "300ms" }}
+              >
                 <div className="w-12 h-12 mb-4 rounded-full bg-primary/10 flex items-center justify-center">
                   <AlertTriangle className="w-6 h-6 text-primary" />
                 </div>
-                <h3 className="text-2xl font-semibold mb-3">Fraud Prevention</h3>
+                <h3 className="text-2xl font-semibold mb-3">
+                  Fraud Prevention
+                </h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  Real-time fraud detection powered by machine learning monitors every transaction
-                  for suspicious activity, protecting you and your customers.
+                  Real-time fraud detection powered by machine learning monitors
+                  every transaction for suspicious activity, protecting you and
+                  your customers.
                 </p>
               </div>
             </div>
@@ -93,17 +119,20 @@ const Features = () => {
 
           {/* Compliance Badges */}
           <div className="grid md:grid-cols-4 gap-6 text-center">
-            {["PCI DSS", "EMV Certified", "SOC 2 Type II", "GDPR Compliant"].map(
-              (badge, index) => (
-                <div
-                  key={badge}
-                  className="p-6 bg-background rounded-xl animate-slide-up"
-                  style={{ animationDelay: `${index * 100}ms` }}
-                >
-                  <p className="font-semibold text-lg">{badge}</p>
-                </div>
-              )
-            )}
+            {[
+              "PCI DSS",
+              "EMV Certified",
+              "SOC 2 Type II",
+              "GDPR Compliant",
+            ].map((badge, index) => (
+              <div
+                key={badge}
+                className="p-6 bg-background rounded-xl animate-slide-up"
+                style={{ animationDelay: `${index * 100}ms` }}
+              >
+                <p className="font-semibold text-lg">{badge}</p>
+              </div>
+            ))}
           </div>
         </div>
       </section>
