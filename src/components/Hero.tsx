@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Play } from "lucide-react";
-import heroImage from "@/assets/hero-pay-img-2.jpg";
+import heroImage from "@/assets/hero-pay-img-2.png";
 
 const Hero = () => {
   return (
